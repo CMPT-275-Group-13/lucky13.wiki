@@ -1,4 +1,4 @@
-Welcome to the lucky13 wiki!
+Welcome to Lucky13!
 
 # Index
 * [Summary](https://github.com/CMPT-275-Group-13/lucky13/wiki/Summary)
@@ -9,7 +9,8 @@ We have been selected by a RNG to come together to create an iOS app to solve Pa
 
 ## History
 
-## 
+## Why Lucky 13?
+Why not?
 
 # Meet the Team
 
