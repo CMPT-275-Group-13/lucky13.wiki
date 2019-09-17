@@ -3,11 +3,11 @@ Welcome to Lucky13!
 # Index
 * [Summary](https://github.com/CMPT-275-Group-13/lucky13/wiki/Summary)
 * [Important Dates](https://github.com/CMPT-275-Group-13/lucky13/wiki/Important-Dates)
-* * [Assignment 1](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-1)
-* * [Assignment 2](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-2)
-* * [Assignment 3](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-3)
-* * [Assignment 4](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-4)
-* * [Assignment 5](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-5)
+  * [Assignment 1](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-1)
+  * [Assignment 2](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-2)
+  * [Assignment 3](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-3)
+  * [Assignment 4](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-4)
+  * [Assignment 5](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-5)
 
 # Background
 We have been selected by a RNG to come together to create an iOS app to solve Parkinson's disease (or at least a specific aspect of it).
