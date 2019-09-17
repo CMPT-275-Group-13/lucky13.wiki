@@ -16,6 +16,7 @@ Choong Jin Ng - jinn@sfu.ca
 Kiel Henkelman - khenkelm@sfu.ca  
 Minh Dinh - qdinh@sfu.ca  
 Elaine Crisostomo - ecrisost@sfu.ca  
+Marco Liang - cwliang@sfu.ca
 
 
 
