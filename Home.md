@@ -34,7 +34,7 @@ Jin is a 5th year Computer Engineering student, experienced in developing softwa
 ## [Elaine Crisostomo](mailto:ecrisost@sfu.ca) | Technical Development Lead
 * ecrisost@sfu.ca
 
-Elaine is a 5th year Computer Engineering student studying at Simon Fraser University. She is proficient in C/C++, C#, Python and SQL. Elaine is currently working part-time as a QA Automation developer at a cryptocurrency startup, Gluwa, where she develops test automation frameworks for the mobile app on both Android and iOS. She hopes to apply her working experience in mobile app development to Paper Plane.
+Elaine is a 5th year Computer Engineering student studying at Simon Fraser University. She is proficient in C/C++, C#, Python and SQL. Elaine is currently working part-time as a QA Automation developer at a cryptocurrency startup, Gluwa, where she develops test automation frameworks for the mobile app on both Android and iOS. She hopes to apply her working experience in mobile app development to Paper Plane. She is also the current Co-President of Burnaby Mountain Toastmasters.
 
 ## [Kiel Henkelman](mailto:khenkelm@sfu.ca) | Quality Assurance
 *  khenkelm@sfu.ca
