@@ -1,3 +1,0 @@
-# Introduction
-
-# Bla bla
