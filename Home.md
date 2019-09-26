@@ -17,6 +17,8 @@ Welcome to the homepage of Lucky 13, the CMPT 275 Group 13 website! Check out ou
 # Background
 We have been selected by a RNG to come together to create an iOS app to solve Parkinson's disease (or at least a specific aspect of it).
 
+On a more serious note, we want to address the problem of patients with mobility problems due to Parkinson's Disease and their interactions with doctors, especially in rural committees. The app aims to bridge that gap as much as possible and to allow improved communications without physically seeing each other.
+
 ## Why Lucky 13?
 Why not?
 
