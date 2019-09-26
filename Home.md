@@ -28,25 +28,31 @@ Why not?
 # Meet the Team
 
 ## [Choong Jin Ng](mailto:jinn@sfu.ca) | Project Manager
+* jinn@sfu.ca
 
 Jin is a 5th year Computer Engineering student, experienced in developing software and managing projects and requirements.. He is proficient in C/C++, Python, PHP, SQL, and embedded systems. His previous experience involves work on an avionics firm, SKYTRAC Systems and working at a web development company, Appnovation Technologies. He enjoys taking photographs.
 
-## [Elaine Crisostomo](ecrisost@sfu.ca) | Technical Development Lead
+## [Elaine Crisostomo](mailto:ecrisost@sfu.ca) | Technical Development Lead
+* ecrisost@sfu.ca
 
 Elaine is a 5th year Computer Engineering student studying at Simon Fraser University. She is proficient in C/C++, C#, Python and SQL. Elaine is currently working part-time as a QA Automation developer at a cryptocurrency startup, Gluwa, where she develops test automation frameworks for the mobile app on both Android and iOS. She hopes to apply her working experience in mobile app development to Paper Plane.
 
-## [Kiel Henkelman](khenkelm@sfu.ca) | Quality Assurance
+## [Kiel Henkelman](mailto:khenkelm@sfu.ca) | Quality Assurance
+*  khenkelm@sfu.ca
 
 Kiel is a 3rd year Computer Engineering Student. He has been programming since early high school, and has most recently finished a 8-month Software Development Co-op at Safe Software, where he worked on Geometry and GIS problems using C++.
 
-## [Marco Liang](cwliang@sfu.ca) | UI/UX Designer
+## [Marco Liang](mailto:cwliang@sfu.ca) | UI/UX Designer
+* cwliang@sfu.ca
 
 Marco is a 3rd year Computer Engineering Student with a minor in Computer Science, experienced in UI design and front-end Android development. He recently finished an 8-month term as a QA Automation Engineer at PerfectMind, where he used Python to develop an automation framework.
 
-## [Angus Kan](angusk@sfu.ca) | Developer
+## [Angus Kan](mailto:angusk@sfu.ca) | Developer
+* angusk@sfu.ca
 
 Angus is a 3rd year Computer Engineering student currently at Simon Fraser University. Angus has experience working with C++, HTML, and CSS. As a developer, he will strive to create a reliable application with the help of his teammates.
 
-## [Minh Dinh](qdinh@sfu.ca) | Developer
+## [Minh Dinh](mailto:qdinh@sfu.ca) | Developer
+* qdinh@sfu.ca
 
 Minh is a 4th year Computer Engineering Student with experiences in software working with C++, MATLAB, and Assembly. Recently, he finished a 4-month coop as System Validation Engineer at Microsemi where he coded test automations for PCIe Switchtec in tclsh. He hopes to learn more about app design in this project.
