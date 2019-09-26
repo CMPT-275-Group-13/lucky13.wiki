@@ -2,10 +2,9 @@ Welcome to the homepage of Lucky 13, the CMPT 275 Group 13 website!
 
 Our [GitHub repository](https://github.com/CMPT-275-Group-13/lucky13) may be checked out via Git using this [link](https://github.com/CMPT-275-Group-13/lucky13.git).
 
-If you want to contact us, reach out to our PM's email address at [jinn@sfu.ca](mailto:jinn@sfu.ca).
+We meet at CSIL Lab every Monday 1530 - 1630 and Friday 0930 - 1130. For internal communication, we use Discord. If you want to talk to the team, contact our Project Manager, Jin, at ([jinn@sfu.ca](mailto:jinn@sfu.ca)).
 
 # Index
-* [Summary](https://github.com/CMPT-275-Group-13/lucky13/wiki/Summary)
 * [Project](https://github.com/CMPT-275-Group-13/lucky13/wiki/Project)
 * [Risk Management](https://github.com/CMPT-275-Group-13/lucky13/wiki/Risk-Management)
 * [Important Dates](https://github.com/CMPT-275-Group-13/lucky13/wiki/Important-Dates)
