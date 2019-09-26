@@ -9,6 +9,7 @@ Welcome to Lucky13!
   * [Assignment 3](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-3)
   * [Assignment 4](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-4)
   * [Assignment 5](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-5)
+*  [Meet the Team](https://github.com/CMPT-275-Group-13/lucky13/wiki#meet-the-team)
 *  [References](https://github.com/CMPT-275-Group-13/lucky13/wiki/References)
 
 # Background
