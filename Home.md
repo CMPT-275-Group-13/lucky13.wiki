@@ -2,6 +2,7 @@ Welcome to Lucky13!
 
 # Index
 * [Summary](https://github.com/CMPT-275-Group-13/lucky13/wiki/Summary)
+* [Project Schedule](https://github.com/CMPT-275-Group-13/lucky13/wiki/Project-Schedule)
 * [Risk Management](https://github.com/CMPT-275-Group-13/lucky13/wiki/Risk-Management)
 * [Important Dates](https://github.com/CMPT-275-Group-13/lucky13/wiki/Important-Dates)
   * [Assignment 1](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-1)
