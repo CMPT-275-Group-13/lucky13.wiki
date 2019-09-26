@@ -1,4 +1,4 @@
-Welcome to the homepage of Lucky 13, the CMPT 275 Group 13 website!
+Welcome to the homepage of Lucky 13, the CMPT 275 Group 13 website! Check out our software project at our GitHub repository ([https://github.com/CMPT-275-Group-13/lucky13](https://github.com/CMPT-275-Group-13/lucky13)
 
 # Index
 * [Summary](https://github.com/CMPT-275-Group-13/lucky13/wiki/Summary)
