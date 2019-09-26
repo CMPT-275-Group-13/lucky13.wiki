@@ -8,7 +8,7 @@ We meet at CSIL Lab every Monday 1530 - 1630 and Friday 0930 - 1130. For interna
 * [Project](https://github.com/CMPT-275-Group-13/lucky13/wiki/Project)
 * [Risk Management](https://github.com/CMPT-275-Group-13/lucky13/wiki/Risk-Management)
 * [Important Dates](https://github.com/CMPT-275-Group-13/lucky13/wiki/Important-Dates)
-  * [Assignment 1](hhttps://drive.google.com/file/d/1K7abjAW_H21SczAvNIaWka9ilVPqf_Gw/preview)
+  * [Assignment 1](https://drive.google.com/file/d/1K7abjAW_H21SczAvNIaWka9ilVPqf_Gw/preview)
   * [Assignment 2](https://github.com/CMPT-275-Group-13/lucky13/wiki/)
   * [Assignment 3](https://github.com/CMPT-275-Group-13/lucky13/wiki/)
   * [Assignment 4](https://github.com/CMPT-275-Group-13/lucky13/wiki/)
