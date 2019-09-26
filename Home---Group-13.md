@@ -1,4 +1,4 @@
-Welcome to Lucky13!
+Welcome to the homepage of Lucky 13, the CMPT 275 Group 13 website!
 
 # Index
 * [Summary](https://github.com/CMPT-275-Group-13/lucky13/wiki/Summary)
@@ -11,12 +11,11 @@ Welcome to Lucky13!
   * [Assignment 4](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-4)
   * [Assignment 5](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-5)
 *  [Meet the Team](https://github.com/CMPT-275-Group-13/lucky13/wiki#meet-the-team)
+*  [Meeting Minutes](https://github.com/CMPT-275-Group-13/lucky13/wiki/Meeting-Minutes)
 *  [References](https://github.com/CMPT-275-Group-13/lucky13/wiki/References)
 
 # Background
 We have been selected by a RNG to come together to create an iOS app to solve Parkinson's disease (or at least a specific aspect of it).
-
-## History
 
 ## Why Lucky 13?
 Why not?
