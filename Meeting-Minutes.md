@@ -1,1 +1,2 @@
-* [Meeting Minutes (16-25 September 2019)](https://drive.google.com/file/d/1W2p2QXmN0b67RT3Ri3Lx3CQwyN5Rcc_1/preview)
+* [Meeting Minutes (16 September -25 September 2019)](https://drive.google.com/file/d/1W2p2QXmN0b67RT3Ri3Lx3CQwyN5Rcc_1/preview)
+* [Meeting Minutes (26 September - 21 October 2019)](https://drive.google.com/file/d/1W2p2QXmN0b67RT3Ri3Lx3CQwyN5Rcc_1/preview)
