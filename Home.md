@@ -11,8 +11,8 @@ We meet at CSIL Lab every Monday 1530 - 1630 and Friday 0930 - 1130. For interna
   * [Assignment 1](https://drive.google.com/file/d/1K7abjAW_H21SczAvNIaWka9ilVPqf_Gw/preview)
   * [Assignment 2](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-2)
   * [Assignment 3](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-3)
-  * [Assignment 4](https://github.com/CMPT-275-Group-13/lucky13/wiki/)
-  * [Assignment 5](https://github.com/CMPT-275-Group-13/lucky13/wiki/)
+  * [Assignment 4](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-4)
+  * [Assignment 5](https://github.com/CMPT-275-Group-13/lucky13/wiki/Assignment-5)
 *  [Meet the Team](https://github.com/CMPT-275-Group-13/lucky13/wiki#meet-the-team)
 *  [Meeting Minutes](https://github.com/CMPT-275-Group-13/lucky13/wiki/Meeting-Minutes)
 
